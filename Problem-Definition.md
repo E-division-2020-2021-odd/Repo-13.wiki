@@ -52,4 +52,11 @@ should not exceed 5-6 thousand budget.
 |03|it should spray sanitizer automatically|
 |04|it should display body temperature of detected person|
 
-Problem
+### Problem definition 1.4
+RK innovation pvt.ltd want a low cost hospitality robot for thier hospitals to serve covid infected patients.
+they wnat thier robot to be semiautomatic,should be locomotive. And robot should  detect body temperature of 
+the patient and display it .It should sanitizethier patients.robot should not exceed weight more than 5 kg.
+And the bot should be hygienic and robot should work upto 3-4 hours on an single charge its volume should not 
+exceed 2x2x3. They wants this project within 6000 rupees 
+
+
