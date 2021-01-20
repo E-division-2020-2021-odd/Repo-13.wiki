@@ -15,10 +15,11 @@ so we have to put them all together as in one.
 we saw this machine in you tube. we just want an ardino IR sensor, a small motor pump an a sanitizer container, a batery and a small pipe procedure is given in the video in the link
 
 
-### Materials required to build prototype
-|sl.no|name of component|image|
-|-----|-----------------|-----|
-|01|ultrasonic sensor/IR sensor|(https://aws.robu.in/wp-content/uploads/2016/01/IR-sensor-Module-2.jpg)|
-|02| aurdino nano/uno|https://in.element14.com/productimages/large/en_GB/1848691-40.jpg|
-
+# Materials required for project
+### 1.ultrasonic/IR sensors
+![](https://www.electronicscomp.com/image/cache/catalog/ultrasonic-sensor-hc-sr04-india-400x400.jpg)
+### 2.aurdino nano/uno
+![](https://www.electronicscomp.com/image/cache/catalog/arduino-nano-v3-board-800x800.jpg)
+### 3. water pump
+![](https://images-na.ssl-images-amazon.com/images/I/516cvA0AkwL._SL1000_.jpg)
 
