@@ -15,19 +15,10 @@ so we have to put them all together as in one.
 we saw this machine in you tube. we just want an ardino IR sensor, a small motor pump an a sanitizer container, a batery and a small pipe procedure is given in the video in the link
 
 
-
-###  Hardware Part
- * Ultrasonic Sensor/ IR sensor
-*  Arduino Nano / Arduino Uno
-*  Relay Module 1 Ch/ 2 Ch
-*  Water Pump
-*  Soapy Water Container
-*  water valve
-*  Power source
-
-### Software Part
-* Arduino IDE
-
-
+### Materials required to build prototype
+|sl.no|name of component|image|
+|-----|-----------------|-----|
+|01|ultrasonic sensor/IR sensor|(https://aws.robu.in/wp-content/uploads/2016/01/IR-sensor-Module-2.jpg)|
+|02| aurdino nano/uno|https://in.element14.com/productimages/large/en_GB/1848691-40.jpg|
 
 
