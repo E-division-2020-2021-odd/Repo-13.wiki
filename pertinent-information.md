@@ -7,7 +7,7 @@ Our project doesn't have a fully existed solution, so we found that our solution
 
 * tempreature detecting machine
 * automatic sanitizer spraying machine
-* a moving robot with its serving hands
+* a base rover 
 
 so we have to put them all together as in one.
 
@@ -22,4 +22,18 @@ https://youtu.be/5yojb3vL-go
 ![](https://www.electronicscomp.com/image/cache/catalog/arduino-nano-v3-board-800x800.jpg)
 ### 3. water pump
 ![](https://images-na.ssl-images-amazon.com/images/I/516cvA0AkwL._SL1000_.jpg)
+## Tempreature detecting machine
 
+This machine is based on ir tempreature detecting sensor which  detects the tempreature and display it.
+ we saw this on youtube chanel
+in this link https://youtu.be/XFASICwpY24
+the things need to do this are 
+* ardino nano
+* thermocouple sensor 
+* a LCD display
+* batery
+## Base rover
+![](https://cdn.sparkfun.com//assets/parts/4/7/4/5/10336-01.jpg)
+This is basically a rover or a drive to which we can fit all this systems. this is made up of 
+2 dc motors with 4 wheel drive conected to a micro controller which controls the motion of motors
+as we saw it in an youtube channel with the link https://youtu.be/vyZwYuF-wi0
