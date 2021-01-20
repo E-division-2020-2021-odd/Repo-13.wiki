@@ -40,6 +40,6 @@ Design a semiautomatic covid essential bot, which is able to detect body tempera
 |06|                                       |
 
 ### Problem definition 1.3
-Design a semiautomatic covid essential bot,which should work hygienicly and that is madeup of 
+Design a semiautomatic covid essential bot,which should work hygienicly and that is made up of 
 non toxic material and it should be able to work for 6-8 hours and less than 5 kg wieght and 
 should not exceed 5-6 thousand budget.
