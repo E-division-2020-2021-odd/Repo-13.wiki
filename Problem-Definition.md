@@ -1,6 +1,6 @@
 # 1. Problem Definition
 ## Need Statement:
-In the pandemic time of covid-19 at entrance and inside of the hospitals,malls,schools,colleges,offices they have to check thier body temperature and sanitizes to them.For that they have to avoid attack of virus by replacement of man by robots those are automatic temperature detecting and sanitizing machine(covid seva bots).
+
 
 ## 1.1 Questions and answers
 |sl no|Questios|Answers|objective/constraints/functions|
