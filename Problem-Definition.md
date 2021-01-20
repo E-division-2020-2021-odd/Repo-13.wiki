@@ -44,4 +44,12 @@ Design a semiautomatic covid essential bot,which should work hygienicly and that
 non toxic material and it should be able to work for 6-8 hours and less than 5 kg wieght and 
 should not exceed 5-6 thousand budget.
 
-I
+## 1.4Identification of functions
+|sl.no|functions|
+|-----|---------|
+|01|it should be locomotive|
+|02|it should detect body temperature|
+|03|it should spray sanitizer automatically|
+|04|it should display body temperature of detected person|
+
+Problem
