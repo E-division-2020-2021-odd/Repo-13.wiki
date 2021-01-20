@@ -1,4 +1,4 @@
-# Problem Definition
+# 1. Problem Definition
 ## Need Statement:
 In the pandemic time of covid-19 at entrance and inside of the hospitals,malls,schools,colleges,offices they have to check thier body temperature and sanitizes to them.For that they have to avoid attack of virus by replacement of man by robots those are automatic temperature detecting and sanitizing machine(covid seva bots).
 
@@ -14,4 +14,32 @@ In the pandemic time of covid-19 at entrance and inside of the hospitals,malls,s
 |7|what should be the wieght of the bot|less than 5 kg|constraint|
 |8|whether itis locomotive or stationary?|it should be locomotive|objective|       |
 |9|should it display the temperature?|yes, it should display temperature|objective|
-|10|what is capacity of sanitizer container?|its capcity of 500ml|objective|
+|10|what is capacity of sanitizer container?|it must have capcity of 500ml|objective|
+|11|how many hours it should work?|minimum of 6-8 hours|constraint|
+
+## 1.2 Identification of clients objectives
+|sl no|clients objectives|
+|-----|------------------|
+|01|machine should be semiautomatic|
+|02|machine should be locomotive|
+|03|machine should be display temperature of detected body|
+|04|it should carry 500 ml of sanitizeter container|
+
+### Problem Definition 1.2
+Design a semiautomatic covid essential bot, which is able to detect body temperature and spray the sanitizer.
+  It should be locomotive and user friendly
+
+## 1.3 Identification of Constraints
+|sl no|constraints|
+|-----|-----------|
+|01|it should less than 5 kg|
+|02|bot should be hygienic|
+|03| bot should work up to 6-8 hours|
+|04|it should made up of non toxic material|
+|05|it should not exceed 5-6 thousandbudget|
+|06|                                       |
+
+### Problem definition 1.3
+Design a semiautomatic covid essential bot,which should work hygienicly and that is madeup of 
+non toxic material and it should be able to work for 6-8 hours and less than 5 kg wieght and 
+should not exceed 5-6 thousand budget.
