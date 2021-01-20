@@ -34,7 +34,7 @@ Design a semiautomatic covid essential bot, which is able to detect body tempera
 |-----|-----------|
 |01|it should less than 5 kg|
 |02|bot should be hygienic|
-|03| bot should work up to 6-8 hours|
+|03| bot should work up to 3-4 hours|
 |04|it should made up of non toxic material|
 |05|it should not exceed 5-6 thousandbudget|
 |06|it should be 2x2x3 sized              |
@@ -43,3 +43,5 @@ Design a semiautomatic covid essential bot, which is able to detect body tempera
 Design a semiautomatic covid essential bot,which should work hygienicly and that is made up of 
 non toxic material and it should be able to work for 6-8 hours and less than 5 kg wieght and 
 should not exceed 5-6 thousand budget.
+
+I
