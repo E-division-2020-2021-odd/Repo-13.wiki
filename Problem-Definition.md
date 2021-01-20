@@ -10,7 +10,7 @@ In the pandemic time of covid-19 at entrance and inside of the hospitals,malls,s
 |3|should machine be the user friendly?|yes, it should user friendly|objective|
 |4|how much machine can cost?|it should not exceed 5-6 thousand|constraint|
 |5|what are the other features you expected?|when it detects man having temperature higher than normal it should be able to sound|function|
-|6|what should be the volume the bot|           |constraints|
+|6|what should be the volume the bot|       2x2x3    |constraints|
 |7|what should be the wieght of the bot|less than 5 kg|constraint|
 |8|whether itis locomotive or stationary?|it should be locomotive|objective|       |
 |9|should it display the temperature?|yes, it should display temperature|objective|
@@ -37,7 +37,7 @@ Design a semiautomatic covid essential bot, which is able to detect body tempera
 |03| bot should work up to 6-8 hours|
 |04|it should made up of non toxic material|
 |05|it should not exceed 5-6 thousandbudget|
-|06|                                       |
+|06|it should be 2x2x3 sized              |
 
 ### Problem definition 1.3
 Design a semiautomatic covid essential bot,which should work hygienicly and that is made up of 
