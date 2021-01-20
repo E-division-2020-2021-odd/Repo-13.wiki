@@ -13,3 +13,8 @@ so we have to put them all together as in one.
 
 ## automatic sanitizing machine
 we saw this machine in you tube. we just want an ardino IR sensor, a small motor pump an a sanitizer container, a batery and a small pipe procedure is given in the video in the link
+
+
+[proximity sensor](https://bit.ly/3ape7I2)
+
+
