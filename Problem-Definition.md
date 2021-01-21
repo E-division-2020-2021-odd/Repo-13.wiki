@@ -52,4 +52,5 @@ should not exceed 5-6 thousand budget.
 |04|it should display body temperature of detected person|
 
 ### Problem definition 1.4
-
+Design a low cost robot to serve covid infected patients. the robot should be semiautomatic, it should be detect body temperature, 
+it should store and dispence the sanitizer. it should be compact and hygenic
