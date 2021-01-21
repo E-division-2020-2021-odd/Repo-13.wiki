@@ -2,7 +2,6 @@
 ## Need Statement: 
 
 
-
 ## 1.1 Questions and answers
 |sl no|Questios|Answers|objective/constraints/functions|
 |-----|--------|-------|-------------------------------|
@@ -21,10 +20,9 @@
 ## 1.2 Identification of clients objectives
 |sl no|clients objectives|
 |-----|------------------|
-|01|machine should be semiautomatic|
-|02|machine should be locomotive|
-|03|machine should be display temperature of detected body|
-|04|it should carry 500 ml of sanitizeter container|
+|01|machine should be semiautomati
+|02|machine should be display temperature of detected body|
+|03|it should store  the sanitizeter container|
 
 ### Problem Definition 1.2
 Design a semiautomatic covid essential bot, which is able to detect body temperature and spray the sanitizer.
@@ -54,8 +52,8 @@ should not exceed 5-6 thousand budget.
 |04|it should display body temperature of detected person|
 
 ### Problem definition 1.4
-RK innovation pvt.ltd want a low cost hospitality robot for thier hospitals to serve covid infected patients.
-they wnat thier robot to be semiautomatic,should be locomotive. And robot should  detect body temperature of 
+design  a low cost  robot for thier hospitals to serve covid infected patients.
+they wnat thier robot toemiautomatic,should be locomotive. And robot should  detect body temperature of 
 the patient and display it .It should sanitizethier patients.robot should not exceed weight more than 5 kg.
 And the bot should be hygienic and robot should work upto 3-4 hours on an single charge its volume should not 
 exceed 2x2x3. They wants this project within 6000 rupees 
