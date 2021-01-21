@@ -20,7 +20,7 @@
 ## 1.2 Identification of clients objectives
 |sl no|clients objectives|
 |-----|------------------|
-|01|machine should be semiautomati
+|01|machine should be semiautomatic|
 |02|machine should be display temperature of detected body|
 |03|it should store  the sanitizeter container|
 
