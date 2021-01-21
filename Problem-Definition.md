@@ -1,6 +1,6 @@
 # 1. Problem Definition
 ## Need Statement: 
-
+ARK inovation wants a low cost robot for the hospitals to serve the covid infected patients.
 
 ## 1.1 Questions and answers
 |sl no|Questios|Answers|objective/constraints/functions|
@@ -23,20 +23,20 @@
 |01|machine should be semiautomatic|
 |02|machine should be display temperature of detected body|
 |03|it should store  the sanitizeter container|
+|04|it should be hygienic|
 
 ### Problem Definition 1.2
-Design a semiautomatic covid essential bot, which is able to detect body temperature and spray the sanitizer.
-  It should be locomotive and user friendly
+Design a semiautomatic covid essential bot, which is able to detect body temperature and display it and spray the sanitizer.
+  It should be hygienic
 
 ## 1.3 Identification of Constraints
 |sl no|constraints|
 |-----|-----------|
 |01|it should less than 5 kg|
-|02|bot should be hygienic|
-|03| bot should work up to 3-4 hours|
-|04|it should made up of non toxic material|
-|05|it should not exceed 5-6 thousandbudget|
-|06|it should be 2x2x3 sized              |
+|02| bot should work up to 3-4 hours|
+|03|it should made up of non toxic material|
+|04|it should not exceed 5-6 thousandbudget|
+|05|it should be 2x2x3 sized              |
 
 ### Problem definition 1.3
 Design a semiautomatic covid essential bot,which should work hygienicly and that is made up of 
@@ -52,10 +52,4 @@ should not exceed 5-6 thousand budget.
 |04|it should display body temperature of detected person|
 
 ### Problem definition 1.4
-design  a low cost  robot for thier hospitals to serve covid infected patients.
-they wnat thier robot toemiautomatic,should be locomotive. And robot should  detect body temperature of 
-the patient and display it .It should sanitizethier patients.robot should not exceed weight more than 5 kg.
-And the bot should be hygienic and robot should work upto 3-4 hours on an single charge its volume should not 
-exceed 2x2x3. They wants this project within 6000 rupees 
-
 
