@@ -23,6 +23,7 @@ https://youtu.be/5yojb3vL-go
 ### 3. water pump
 ![](https://images-na.ssl-images-amazon.com/images/I/516cvA0AkwL._SL1000_.jpg)
 ## Tempreature detecting machine
+!![](https://circuitdigest.com/sites/default/files/projectimage_mic/Arduino-Digital-Thermometer.jpg)
 
 This machine is based on ir tempreature detecting sensor which  detects the tempreature and display it.
  we saw this on youtube chanel
