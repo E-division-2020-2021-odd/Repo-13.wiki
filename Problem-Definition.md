@@ -16,6 +16,7 @@ ARK inovation wants a low cost robot for the hospitals to serve the covid infect
 |9|should it display the temperature?|yes, it should display temperature|objective|
 |10|what is capacity of sanitizer container?|it must have capcity of 500ml|objective|
 |11|how many hours it should work?|minimum of 6-8 hours|constraint|
+|12|should it help in consultation with doctor|it should able to conduct video consultancy with doctors|function|
 
 ## 1.2 Identification of clients objectives
 |sl no|clients objectives|
@@ -50,7 +51,7 @@ should not exceed 5-6 thousand budget.
 |02|it should detect body temperature|
 |03|it should spray sanitizer automatically|
 |04|it should display body temperature of detected person|
-
+|05|it should give video consultancy with doctor|
 ## ### Problem definition 1.4
 Design a low cost robot to serve covid infected patients. the robot should be semiautomatic, it should be detect body temperature, 
 it should store and dispence the sanitizer. it should be compact and hygenic. the weight of robot should not exceed 5 kg. it should work up to 4-5.
