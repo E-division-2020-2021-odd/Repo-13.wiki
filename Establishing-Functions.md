@@ -17,11 +17,5 @@
 |12|display live consultancy|
 |13|sound should be auidible to patient|
 
-
-
-
-
-
-
-
+#  Function tree
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/start%202.png)
