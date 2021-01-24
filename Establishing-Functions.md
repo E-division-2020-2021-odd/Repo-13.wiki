@@ -23,7 +23,7 @@
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/start%203.png)
  
 # Identified sub-sustems
-1. thermal scaner
-1. sanitizer dispenser
-1. locomotion(rover)
-1. live video conductor
+1. thermal scaner unit
+1. sanitizer dispenser unit
+1. locomotion(rover) unit
+1. live video conductor unit
