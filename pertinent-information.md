@@ -18,8 +18,7 @@ https://youtu.be/5yojb3vL-go
 # Materials required for project
 ### 1.ultrasonic/IR sensors
 ![](https://www.electronicscomp.com/image/cache/catalog/ultrasonic-sensor-hc-sr04-india-400x400.jpg)
-### 2.aurdino nano/uno
-![](https://www.electronicscomp.com/image/cache/catalog/arduino-nano-v3-board-800x800.jpg)
+
 ### 3. water pump
 ![](https://images-na.ssl-images-amazon.com/images/I/516cvA0AkwL._SL1000_.jpg)
 ## Tempreature detecting machine
@@ -29,12 +28,15 @@ This machine is based on ir tempreature detecting sensor which  detects the temp
  we saw this on youtube chanel
 in this link https://youtu.be/XFASICwpY24
 the things need to do this are 
-* ardino nano
-* thermocouple sensor 
-* a LCD display
-* batery
-## Base rover
-![](https://cdn.sparkfun.com//assets/parts/4/7/4/5/10336-01.jpg)
-This is basically a rover or a drive to which we can fit all this systems. this is made up of 
-2 dc motors with 4 wheel drive conected to a micro controller which controls the motion of motors
-as we saw it in an youtube channel with the link https://youtu.be/vyZwYuF-wi0
+ 
+ ### Materials required for project
+* ardino mega 2650
+*  IR thermal sensor 
+*  a LCD display 16x32 bits 
+*  robo wheel
+*  gear motor
+*  ultrasonic sensor
+*  sanitizer bottle
+*  tab (for doctor cunsultancy)
+*  IR sensor  
+
