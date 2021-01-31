@@ -18,11 +18,15 @@ https://youtu.be/5yojb3vL-go
 # Materials required for project
 ### 1.ultrasonic/IR sensors
 ![](https://www.electronicscomp.com/image/cache/catalog/ultrasonic-sensor-hc-sr04-india-400x400.jpg)
+fig1.ultrasonic sensor
 
 ### 3. water pump
 ![](https://images-na.ssl-images-amazon.com/images/I/516cvA0AkwL._SL1000_.jpg)
+fig2.water pump
+
 ## Tempreature detecting machine
 !![](https://circuitdigest.com/sites/default/files/projectimage_mic/Arduino-Digital-Thermometer.jpg)
+fig3.lcd board
 
 This machine is based on ir tempreature detecting sensor which  detects the tempreature and display it.
  we saw this on youtube chanel
