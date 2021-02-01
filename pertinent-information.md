@@ -11,7 +11,7 @@ Our project doesn't have a fully existed solution, so we found that our solution
 
 so we have to put them all together as in one.
 
-## automatic sanitizing machine
+#  automatic sanitizing machine
 we saw this machine in you tube. we just want an ardino IR sensor, a small motor pump an a sanitizer container, a batery and a small pipe procedure is given in the video in the link
 https://youtu.be/5yojb3vL-go
 
@@ -24,14 +24,18 @@ fig1.ultrasonic sensor
 ![](https://images-na.ssl-images-amazon.com/images/I/516cvA0AkwL._SL1000_.jpg)
 fig2.water pump
 
-## Tempreature detecting machine
+# Tempreature detecting machine
 !![](https://circuitdigest.com/sites/default/files/projectimage_mic/Arduino-Digital-Thermometer.jpg)
 fig3.lcd board
+
 
 This machine is based on ir tempreature detecting sensor which  detects the tempreature and display it.
  we saw this on youtube chanel
 in this link https://youtu.be/XFASICwpY24
 the things need to do this are 
+
+# BASE ROVER
+
  
  ### Materials required for project
 * ardino mega 2650
