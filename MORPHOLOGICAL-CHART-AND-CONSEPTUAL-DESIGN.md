@@ -7,3 +7,6 @@
 
 
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/design%202.jpeg)
+
+#  DESIGN 3
+![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/design%203.jpeg)
