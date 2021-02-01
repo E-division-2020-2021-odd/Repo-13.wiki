@@ -53,6 +53,7 @@ should not exceed 5-6 thousand budget.
 |04|it should display body temperature of detected person|
 |05|it should give video consultancy with doctor|
 ##  Problem definition 1.4
-Design a low cost robot to serve covid infected patients. the robot should be semiautomatic, it should be detect body temperature, 
-it should store and dispence the sanitizer. it should be compact and hygenic. the weight of robot should not exceed 5 kg. it should work up to 4-5.
-it should be made up of non toxic material,the size of the robot should be with in 2x2x3 feet. The budget of project must not exceed 6000 rupees. it should be locomotive, it should dispence sanitizer.It should display the detected body temperature. it should be able to give video consultancy to the patient with doctor.
+Design a low cost robot to serve covid infected patients.  It should be detect body temperature, 
+it should sense human hands and dispence the sanitizer. It should be compact and hygenic. The weight of robot should not exceed 5 kg. It should work up to 4-5 hours.
+It should be made up of non toxic material,the size of the robot should be with in 1.5x1.5x1.5 feet. The budget of project must not exceed 6000 rupees. It should be locomotive, it should sense human hands dispence sanitizer. It should display the detected body temperature. 
+It should be able to give video consultancy to the patient with doctor.
