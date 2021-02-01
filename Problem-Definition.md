@@ -21,11 +21,10 @@ COVID ESSENTIAL BOT: ARK inovation wants a low cost robot for the hospitals to s
 ## 1.2 Identification of clients objectives
 |sl no|clients objectives|
 |-----|------------------|
-|01|machine should be semiautomatic|
-|02|machine should be display temperature of detected body|
-|03|it should store  the sanitizeter container|
-|04|it should be hygienic|
-
+|01|machine should be display temperature of detected body|
+|02|it should store  the sanitizeter container|
+|03|it should be hygienic|
+|04|It should be able to sense human hands|
 ### Problem Definition 1.2
 Design a semiautomatic covid essential bot, which is able to detect body temperature and display it and spray the sanitizer.
   It should be hygienic
@@ -33,25 +32,28 @@ Design a semiautomatic covid essential bot, which is able to detect body tempera
 ## 1.3 Identification of Constraints
 |sl no|constraints|
 |-----|-----------|
-|01|it should less than 5 kg|
-|02| bot should work up to 3-4 hours|
-|03|it should made up of non toxic material|
-|04|it should not exceed 5-6 thousandbudget|
-|05|it should be 2x2x3 sized              |
+|01|It should less than 5 kg|
+|02| Bot should work up to 3-4 hours|
+|03|It should made up of non toxic material|
+|04|It should not exceed 5-6 thousand budget|
+|05|It should be 1.5 x 1.5 x 1.5feet sized              |
 
 ### Problem definition 1.3
 Design a semiautomatic covid essential bot,which should work hygienicly and that is made up of 
-non toxic material and it should be able to work for 6-8 hours and less than 5 kg wieght and 
+non toxic material and it should be able to work for 3-4 hours and less than 5 kg wieght and 
 should not exceed 5-6 thousand budget.
 
 ## 1.4Identification of functions
-|sl.no|functions|
+|sl.no|Functions|
 |-----|---------|
-|01|it should be locomotive|
-|02|it should detect body temperature|
-|03|it should spray sanitizer automatically|
-|04|it should display body temperature of detected person|
-|05|it should give video consultancy with doctor|
+|01|It should be locomotive|
+|02|It should sense human hands|
+|02|It should detect body temperature|
+|03|It should display sanitizer automatically|
+|04|It should display body temperature of detected person|
+|05|It should give video consultancy with doctor|
+
+
 ##  Problem definition 1.4
 Design a low cost robot to serve covid infected patients.  It should be detect body temperature, 
 it should sense human hands and dispence the sanitizer. It should be compact and hygenic. The weight of robot should not exceed 5 kg. It should work up to 4-5 hours.
