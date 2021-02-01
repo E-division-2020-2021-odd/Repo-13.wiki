@@ -48,10 +48,10 @@ should not exceed 5-6 thousand budget.
 |-----|---------|
 |01|It should be locomotive|
 |02|It should sense human hands|
-|02|It should detect body temperature|
-|03|It should display sanitizer automatically|
-|04|It should display body temperature of detected person|
-|05|It should give video consultancy with doctor|
+|03|It should detect body temperature|
+|04|It should display sanitizer automatically|
+|05|It should display body temperature of detected person|
+|06|It should give video consultancy with doctor|
 
 
 ##  Problem definition 1.4
