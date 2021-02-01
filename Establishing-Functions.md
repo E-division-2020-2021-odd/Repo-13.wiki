@@ -13,7 +13,7 @@
 |08|Live video conductor|
 
 #  Function tree
-![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/start%202.png)
+![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/function%20tree%202.png)
 # CLUSTERING OF FUNCTION
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/start%203.png)
  
