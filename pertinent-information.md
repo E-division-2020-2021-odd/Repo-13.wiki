@@ -35,6 +35,10 @@ in this link https://youtu.be/XFASICwpY24
 the things need to do this are 
 
 # BASE ROVER
+![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/download%20(1).jpg)
+
+this will help robot for locomotion. we saw this in an youtube video of the given link https://youtu.be/1n_KjpMfVT0
+ 
 
  
  ### Materials required for project
