@@ -1,3 +1,4 @@
 # MORPHOLOGICAL CHART
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/morph.png)
 #  DESIGN 1 (558)
+![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/WhatsApp%20Image%202021-02-02%20at%201.57.40%20PM%20(4).jpeg)
