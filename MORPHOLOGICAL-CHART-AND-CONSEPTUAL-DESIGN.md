@@ -27,3 +27,5 @@
 # DESIGN 3 (527)
 
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/WhatsApp%20Image%202021-02-02%20at%201.50.51%20PM.jpeg)
+
+![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/WhatsApp%20Image%202021-02-02%20at%201.49.18%20PM.jpeg)
