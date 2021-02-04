@@ -3,11 +3,11 @@
 |----------|---------|-------|-------|-------|-------|
 |power consumption|3|datum|-|-|-|
 |cost|5|datum|-|-|-|
-|accuracy|4|datum|+|-|-|
-|standered use of parts|4|datum|0|-|-|
-|+score|   |   datum |  1|0|0|
-|-score|   | datum  |2|3|2|
-|total|  |   0 |-1|-3|-2|
+|accuracy|4|datum|+|-|0|
+|standered use of parts|4|datum|0|0|-|
+|+score|   |   datum |  +4|0|0|
+|-score|   | datum  |-8|-12|2|
+|total|  |   0 |-4|-12|-12|
 # DESIGN 1
 
 |OBJECTIVES|WEIGHTAGE|SCORE|REASON|
@@ -45,7 +45,7 @@
 |power consumption|3|(-)|o-led consume more power than lcd|
 |cost|5|(-)|rack and pinion and proximity sensor are costlier|
 |accuracy|4|(0)|both are of same accuracy|
-|STD use of material|4|(0)|proximity is not std than bluetooth|
+|STD use of material|4|(-1)|proximity is not std than bluetooth|
 |total|   | (-12)|  |
 
 
