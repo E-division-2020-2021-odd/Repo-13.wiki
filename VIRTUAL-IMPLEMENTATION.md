@@ -41,11 +41,15 @@ Total current is = 4x300*10^-3
 
 we will consider factor of safety
   => 1.2*1.2=1.44 Amp
+
+
 12 volt and 1.5 Amp (1)
 
 
 as we are also using 1 servo of 5 volt and 600 amp 
 and a dc motor pump of 5 volt and 1000 mAmp 
-total current required is= 1600x1.2
+total current required is= 1600x1.2(FOS)
  =1920 mAmp
+
+
  5 volt and 2 Amp
