@@ -23,15 +23,15 @@
 
 ## battery and motor sizeing
 ### motor sizeng
-weight of whole system is=4 kg.
+weight of whole system is=6 kg.
 ie = mg
 daimetre of wheel is 10 cm
 
 load = mgd/2
-T=5*10/2
- =20 kg-cmcube
+T=6*10/2
+ =30 kg-cmcube
 we need 4 motor 
-Each motor gets 20/4 kg-cmcube
+Each motor gets 30/4 kg-cmcube
 =>then we need dc motors of 15 rpm at 12 volt
 ### battery sizeing
 
