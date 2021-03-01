@@ -25,13 +25,14 @@
 ### motor sizeng
 weight of whole system is=6 kg.
 ie = mg
-daimetre of wheel is 10 cm
+daimetre of wheel is 12 cm
 
 load = mgd/2
-T=6*10/2
- =30 kg-cmcube
+T=6*12/2
+ =36 kg-cmcube
 we need 4 motor 
-Each motor gets 30/4 kg-cmcube
+Each motor gets 36/4 kg-cmcube =8kg-cm cube
+
 =>then we need dc motors of 15 rpm at 12 volt
 ### battery sizeing
 
@@ -46,7 +47,7 @@ we will consider factor of safety
 =>12 volt and 1.5 Amp (1)
 
 
-as we are also using 1 servo of 5 volt and 600 amp 
+as we are also using 1 servo of 5 volt and 600 mAmp 
 and a dc motor pump of 5 volt and 1000 mAmp 
 total current required is= 1600x1.2(FOS)
  =1920 mAmp
