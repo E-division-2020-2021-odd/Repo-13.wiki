@@ -19,3 +19,32 @@
 |15|LCD display|16*32bits  |01|
 |16|motor pump|  |01|
 |17|bluetooth speakers|  |01|
+
+
+## battery and motor sizeing
+### motor sizeng
+weight of whole system is=4 kg.
+ie = mg
+daimetre of wheel is 10 cm
+
+load = mgd/2
+T=5*10/2
+ =20 kg-cmcube
+we need 4 motor 
+Each motor gets 20/4 kg-cmcube
+=>then we need dc motors of 15 rpm at 12 volt
+### battery sizeing
+
+as we need 4 dc motors of 12 volt and 300 mAmp each
+Total current is = 4*300*10^-3
+                 = 1.2 amp
+
+we will consider factor of safety
+  => 1.2*1.2=1.44 Amp
+12 volt and 1.5 Amp (1)
+
+
+as we are also using 1 servo of 5 volt and 600 amp 
+and a dc motor pump of 5 volt and 1000 mAmp 
+total current required is =1920 mAmp
+ 5 volt and 2 Amp
