@@ -46,5 +46,6 @@ we will consider factor of safety
 
 as we are also using 1 servo of 5 volt and 600 amp 
 and a dc motor pump of 5 volt and 1000 mAmp 
-total current required is =1920 mAmp
+total current required is= 1600x1.2
+ =1920 mAmp
  5 volt and 2 Amp
