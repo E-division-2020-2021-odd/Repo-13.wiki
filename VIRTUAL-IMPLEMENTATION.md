@@ -36,7 +36,7 @@ Each motor gets 20/4 kg-cmcube
 ### battery sizeing
 
 as we need 4 dc motors of 12 volt and 300 mAmp each
-Total current is = 4*300*10^-3
+Total current is = 4x300*10^-3
                  = 1.2 amp
 
 we will consider factor of safety
