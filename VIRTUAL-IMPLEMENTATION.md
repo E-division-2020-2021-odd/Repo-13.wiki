@@ -6,7 +6,7 @@
 |02|DC motor clamps| |04|
 |03|screws/nuts| half inch|172|
 |04|foam sheat|1m x 1m x 2mm|1  |
-|05|DC motor|15RPM  |04|
+|05|DC motor|10RPM  |04|
 |06|servo motor|SG90  |01|
 |07|arduino|mega 2056  |01|
 |08|relay|1 chanel  |04|
@@ -23,17 +23,20 @@
 
 ## battery and motor sizeing
 ### motor sizeng
-weight of whole system is=6 kg.
+weight of whole system is=5 kg.
 ie = mg
 daimetre of wheel is 12 cm
 
 load = mgd/2
-T=6*12/2
+T=5*12/2
  =36 kg-cmcube
 we need 4 motor 
-Each motor gets 36/4 kg-cmcube =8kg-cm cube
+Each motor gets 30/4 kg-cmcube =7.5kg-cm cube
 
-=>then we need dc motors of 15 rpm at 12 volt
+by considering (FOS)=7.5x1.2(FOS)
+                     =9kg-cmcube
+
+=>then we need dc motors of 10rpm at 12 volt
 ### battery sizeing
 
 as we need 4 dc motors of 12 volt and 300 mAmp each
