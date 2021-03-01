@@ -8,7 +8,7 @@
 |04|foam sheat|1m x 1m x 2mm|1  |
 |05|DC motor|10RPM  |04|
 |06|servo motor|SG90  |01|
-|07|arduino|mega 2056  |01|
+|07|arduino|mega 2560  |01|
 |08|relay|1 chanel  |04|
 |09|bluetooth|  |01|
 |10|robo wheels| 10 - 12 cm |04|
@@ -21,8 +21,8 @@
 |17|bluetooth speakers|  |01|
 
 
-## battery and motor sizeing
-### motor sizeng
+## battery and motor sizing
+### motor sizing
 weight of whole system is=5 kg.
 ie = mg
 daimetre of wheel is 12 cm
