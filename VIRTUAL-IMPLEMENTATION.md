@@ -5,7 +5,7 @@
 |01| clamp|single |82|
 |02|DC motor clamps| |04|
 |03|screws/nuts| half inch|172|
-|04|foam sheat|1m*1m*2mm|1  |
+|04|foam sheat|1m x 1m x 2mm|1  |
 |05|DC motor|15RPM  |04|
 |06|servo motor|SG90  |01|
 |07|arduino|mega 2056  |01|
