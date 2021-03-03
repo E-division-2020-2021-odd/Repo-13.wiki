@@ -30,7 +30,7 @@
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/roving%20unit%202.png)
 
 ##  CONSULTANCY UNIT
-
+![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/consuling%20unit%20circuit%20diagram.png)
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/consultancy%20unit.png)
 
 ## SANITIZER DISPENZER
