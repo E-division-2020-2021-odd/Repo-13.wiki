@@ -19,8 +19,10 @@
 |15|LCD display|16*32bits  |01|
 |16|motor pump|  |01|
 |17|bluetooth speakers|  |01|
-##  FLOWCHARTS
-### TEMPERATURE DETECTING
+#  FLOWCHARTS AND CIRCUIT DIAGRAM
+
+##  TEMPERATURE DETECTING
+![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/temperature%20sensing%20unit%20circuit%20diagram.png)
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/thermal%20sensing%20unit.png)
 
 ### ROVING UNIT
