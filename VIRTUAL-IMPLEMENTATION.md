@@ -19,6 +19,14 @@
 |15|LCD display|16*32bits  |01|
 |16|motor pump|  |01|
 |17|bluetooth speakers|  |01|
+##  FLOWCHARTS
+
+### CONSULTANCY UNIT
+![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/consultancy%20unit.png)
+
+
+
+
 
 
 ## battery and motor sizing
