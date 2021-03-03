@@ -25,13 +25,15 @@
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/temperature%20sensing%20unit%20circuit%20diagram.png)
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/thermal%20sensing%20unit.png)
 
-### ROVING UNIT
+## ROVING UNIT
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/roving%20unit%202.png)
 
-### CONSULTANCY UNIT
+##  CONSULTANCY UNIT
+
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/consultancy%20unit.png)
 
-
+## SANITIZER DISPENZER
+![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/sanitizer%20dispensing%20unit%20circuit%20diagram.png)
 
 
 
