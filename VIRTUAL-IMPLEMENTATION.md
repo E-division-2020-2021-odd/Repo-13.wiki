@@ -20,6 +20,9 @@
 |16|motor pump|  |01|
 |17|bluetooth speakers|  |01|
 ##  FLOWCHARTS
+### TEMPERATURE DETECTING
+![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/thermal%20sensing%20unit.png)
+
 ### ROVING UNIT
 ![](https://github.com/E-division-2020-2021-odd/Repo-13/blob/main/roving%20unit%202.png)
 
