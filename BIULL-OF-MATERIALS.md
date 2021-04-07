@@ -1,1 +1,1 @@
-![](https://github.com/E-division-2020-2021-odd/Repo-13/commit/3ec602797b53769ee3aa30046433135bb4e359dd#diff-e28c7e6855d335ad56ca368b3b7fe5a795489bc420f29fd9c871dbfdf3d48784)
+![bom sheat22](https://user-images.githubusercontent.com/77520782/113878668-7284ca00-97d7-11eb-8e39-905e83036634.jpg)
