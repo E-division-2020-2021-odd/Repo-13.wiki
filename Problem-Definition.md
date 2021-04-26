@@ -8,7 +8,7 @@ COVID ESSENTIAL BOT: ARK inovation wants a low cost robot for the hospitals to s
 |1|machine should portable or not?|the machine should portable|objective|
 |2|should the machine be automatic or manual?|the machine should be semiautomatic|objective|
 |3|should machine be the user friendly?|yes, it should user friendly|objective|
-|4|how much machine can cost?|it should not exceed 5-6 thousand|constraint|
+|4|how much machine can cost?|it should not exceed 8-9 thousand|constraint|
 |5|what are the other features you expected?|when it detects man having temperature higher than normal it should be able to sound|function|
 |6|what should be the volume the bot|       2x2x3    |constraints|
 |7|what should be the wieght of the bot|less than 5 kg|constraint|
@@ -35,7 +35,7 @@ Design a semiautomatic covid essential bot, which is able to detect body tempera
 |01|It should less than 5 kg|
 |02| Bot should work up to 3-4 hours|
 |03|It should made up of non toxic material|
-|04|It should not exceed 5-6 thousand budget|
+|04|It should not exceed 8-9 thousand budget|
 |05|It should be 1.5 x 1.5 x 1.5feet sized              |
 
 ### Problem definition 1.3
@@ -57,5 +57,5 @@ should not exceed 5-6 thousand budget.
 ##  Problem definition 1.4
 Design a low cost robot to serve covid infected patients.  It should be detect body temperature, 
 it should sense human hands and dispence the sanitizer. It should be compact and hygenic. The weight of robot should not exceed 5 kg. It should work up to 4-5 hours.
-It should be made up of non toxic material,the size of the robot should be with in 1.5x1.5x1.5 feet. The budget of project must not exceed 6000 rupees. It should be locomotive, it should sense human hands dispence sanitizer. It should display the detected body temperature. 
+It should be made up of non toxic material,the size of the robot should be with in 1.5x1.5x1.5 feet. The budget of project must not exceed 9000 rupees. It should be locomotive, it should sense human hands dispence sanitizer. It should display the detected body temperature. 
 It should be able to give video consultancy to the patient with doctor.
